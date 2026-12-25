@@ -1,0 +1,6 @@
+@BinAbdElkader.API_HostAddress = http://localhost:5286
+
+GET {{BinAbdElkader.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
